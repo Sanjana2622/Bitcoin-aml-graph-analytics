@@ -1,0 +1,11 @@
+metric,value
+transactions (nodes),203769
+payment-flow edges,234355
+illicit / licit / unknown,"4,545 / 42,019 / 157,205"
+time steps,49
+failed validation checks,0
+weakly connected components,49
+graph is a DAG,True
+longest directed path (hops),1248
+illicit homophily lift (sender -> receiver),5.34
+largest illicit group (nodes),183

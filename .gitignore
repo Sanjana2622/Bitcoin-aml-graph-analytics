@@ -1,0 +1,11 @@
+# Raw Elliptic data (download separately, see README)
+data/*.csv
+# Spark / notebook outputs that can be regenerated
+notebooks/output/parquet/
+notebooks/output/graph/
+spark-warehouse/
+metastore_db/
+derby.log
+hadoop/mapreduce/local_output/
+__pycache__/
+.ipynb_checkpoints/
