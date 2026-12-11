@@ -72,7 +72,7 @@ The dataset contains three main CSV files:
 - `elliptic_txs_classes.csv`
 - `elliptic_txs_edgelist.csv`
 
-**Dataset source:** [Elliptic Dataset – PyTorch Geometric](https://data.pyg.org/datasets/elliptic/)
+**Dataset source:** [Elliptic Bitcoin Dataset – Kaggle](https://www.kaggle.com/datasets/ellipticco/elliptic-data-set)
 
 The original CSV files are not included in this repository. They must be downloaded separately.
 
